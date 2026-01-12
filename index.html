@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Th. Basanta Singh | Cabinet Minister</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Plus Jakarta Sans', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+              anton: ['Anton', 'sans-serif'],
+            },
+            colors: {
+              brand: {
+                black: 'var(--bg-primary)',
+                dark: 'var(--bg-secondary)',
+                gold: 'var(--brand-gold)',
+                champagne: 'var(--brand-champagne)',
+                slate: 'var(--text-secondary)',
+                text: 'var(--text-primary)',
+                card: 'var(--card-bg)',
+              }
+            },
+            animation: {
+              'marquee': 'marquee 40s linear infinite',
+              'marquee-reverse': 'marquee-reverse 40s linear infinite',
+              'pulse-slow': 'pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'float-slow': 'float-premium 8s ease-in-out infinite',
+            },
+            keyframes: {
+              marquee: {
+                '0%': { transform: 'translateX(0)' },
+                '100%': { transform: 'translateX(-50%)' },
+              },
+              'marquee-reverse': {
+                '0%': { transform: 'translateX(-50%)' },
+                '100%': { transform: 'translateX(0)' },
+              },
+              'float-premium': {
+                '0%, 100%': { transform: 'translateY(0px)' },
+                '50%': { transform: 'translateY(-6px)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      :root {
+        /* Expensive Royal Dark Palette */
+        --bg-primary: #04080f;
+        --bg-secondary: #020408;
+        --text-primary: #f8fafc;
+        --text-secondary: #64748b;
+        --brand-gold: #d4af37; /* Authentic 24k Gold */
+        --brand-champagne: #f3e5ab;
+        --glass-bg: rgba(4, 8, 15, 0.75);
+        --glass-border: rgba(212, 175, 55, 0.25);
+        --card-bg: rgba(10, 15, 25, 0.7);
+        --border-color: rgba(255, 255, 255, 0.08);
+        --shaping-sweep: rgba(255, 255, 255, 0.9);
+        --btn-bg: #04080f;
+        --sweep-color: #ffffff;
+      }
+
+      [data-theme='light'] {
+        /* Elite High-Contrast Light Palette - Premium Sovereign Silk Blue Variation */
+        --bg-primary: #dae2ed; /* Deeper, more visible and expensive looking blue-grey */
+        --bg-secondary: #cbd5e1;
+        --text-primary: #0f172a; 
+        --text-secondary: #334155;
+        --brand-gold: #926b15; 
+        --brand-champagne: #b45309;
+        --glass-bg: rgba(218, 226, 237, 0.95);
+        --glass-border: rgba(146, 107, 21, 0.4);
+        --card-bg: #ffffff; 
+        --border-color: rgba(146, 107, 21, 0.15);
+        --shaping-sweep: rgba(146, 107, 21, 0.45);
+        --btn-bg: #050505;
+        --sweep-color: #926b15;
+      }
+
+      body {
+        background-color: var(--bg-primary);
+        color: var(--text-primary);
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        transition: background-color 1s cubic-bezier(0.4, 0, 0.2, 1), color 1s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      /* Premium Glassmorphism */
+      .luxury-glass {
+        background: var(--glass-bg);
+        backdrop-filter: blur(50px);
+        border: 0.5px solid var(--glass-border);
+      }
+      
+      /* Liquid Metal Text Reveal */
+      .text-flag-shaping {
+        background: 
+          linear-gradient(
+            110deg, 
+            transparent 0%, 
+            transparent 42%, 
+            var(--shaping-sweep) 50%, 
+            transparent 58%,
+            transparent 100%
+          ),
+          linear-gradient(
+            to right,
+            #FF9933 0%,
+            #e65100 12%,
+            var(--text-primary) 28%,
+            var(--text-secondary) 48%,
+            #2e7d32 64%,
+            #1b5e20 80%,
+            #FF9933 100%
+          );
+        background-size: 250% 100%, 400% 100%;
+        background-position: -125% 0, 0% 0%;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        display: inline-block;
+        line-height: 0.85; 
+        animation: 
+          shaping-specular-sweep 4.5s cubic-bezier(0.19, 1, 0.22, 1) infinite,
+          shaping-silk-flow 25s linear infinite;
+      }
+
+      @keyframes shaping-specular-sweep {
+        0% { background-position: -125% 0, 0% 0%; }
+        40%, 100% { background-position: 125% 0, 0% 0%; }
+      }
+
+      @keyframes shaping-silk-flow {
+        0% { background-position: -125% 0, 0% 0%; }
+        100% { background-position: -125% 0, -400% 0%; }
+      }
+
+      /* Infinite Radiance Text */
+      .text-shine {
+        background: linear-gradient(
+          to right,
+          var(--brand-gold) 0%,
+          #fff 20%,
+          var(--brand-gold) 40%,
+          var(--brand-champagne) 60%,
+          #fff 80%,
+          var(--brand-gold) 100%
+        );
+        background-size: 200% auto;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: shine-permanent 5s linear infinite;
+      }
+
+      @keyframes shine-permanent {
+        0% { background-position: 0% center; }
+        100% { background-position: -200% center; }
+      }
+
+      /* Premium Button Surface */
+      .btn-luxury-shimmer {
+        background: linear-gradient(
+          90deg, 
+          var(--brand-gold) 0%, 
+          #ffffff 45%, 
+          var(--brand-gold) 55%, 
+          #ffffff 65%, 
+          var(--brand-gold) 100%
+        );
+        background-size: 200% auto;
+        animation: shimmer-permanent 3s infinite ease-in-out;
+        box-shadow: 0 10px 30px -10px var(--brand-gold);
+      }
+
+      @keyframes shimmer-permanent {
+        0% { background-position: 200% center; }
+        100% { background-position: -200% center; }
+      }
+
+      /* Animated Silk Border */
+      .animated-border-wrapper {
+        position: relative;
+        padding: 3px; /* Slightly thicker for visibility */
+        overflow: hidden;
+        display: flex;
+        background: var(--border-color);
+        transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+      }
+      
+      .animated-border-wrapper::before {
+        content: '';
+        position: absolute;
+        width: 400%;
+        height: 400%;
+        top: -150%;
+        left: -150%;
+        background: conic-gradient(
+          from 0deg,
+          transparent 0deg, 
+          var(--accent-color, var(--brand-gold)) 30deg, 
+          var(--sweep-color, #fff) 60deg, 
+          var(--accent-color, var(--brand-gold)) 90deg, 
+          transparent 120deg
+        );
+        animation: silk-rotate 6s linear infinite; 
+        z-index: 0;
+        opacity: 0.9; 
+      }
+
+      .animated-border-content {
+        position: relative;
+        z-index: 1;
+        background: var(--bg-primary);
+        width: 100%;
+        height: 100%;
+        border-radius: inherit;
+        transition: background 1s ease, transform 0.6s ease;
+      }
+
+      @keyframes silk-rotate {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+
+      /* Premium Breathing Card Glow */
+      .breathing-card {
+        animation: card-breath 8s ease-in-out infinite;
+      }
+
+      @keyframes card-breath {
+        0%, 100% { filter: drop-shadow(0 0 5px rgba(212, 175, 55, 0.1)); }
+        50% { filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.3)); }
+      }
+
+      .stat-float {
+        animation: float-premium 10s ease-in-out infinite;
+      }
+
+      ::-webkit-scrollbar { width: 4px; }
+      ::-webkit-scrollbar-track { background: var(--bg-primary); }
+      ::-webkit-scrollbar-thumb { background: linear-gradient(to bottom, var(--brand-gold), var(--brand-champagne)); }
+
+      [data-theme='light'] .animated-border-wrapper {
+        box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Premium Hover Interaction */
+      .premium-hover-lift {
+        transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .premium-hover-lift:hover {
+        transform: translateY(-8px) scale(1.01);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.475.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "Th. Basanta Singh - Education Minister Portfolio",
+  "description": "A modern, responsive portfolio for Th. Basanta Singh, Education Minister of Manipur, featuring key initiatives, achievements, and an AI-powered policy assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
